@@ -1,0 +1,6 @@
+{
+  "name": "Team Sadaqa — Dona con Trasparenza",
+  "description": "Calcola l'impatto reale della tua donazione per pasti caldi ed emergenza freddo con Team Sadaqa. Trasparenza, Adl e Amana in ogni gesto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
